@@ -65,7 +65,7 @@ Launch the modern, responsive web application featuring live scenario forecastin
 python -m streamlit run app.py
 ```
 *(or `streamlit run app.py` if your Scripts directory is on PATH)*
-*Access the local dashboard in your browser at: [http://localhost:8501](http://localhost:8501)*
+*Access the local dashboard in your browser at: [http://localhost:8501](http://localhost:8501/)*
 
 ### Option 2: Jupyter Notebooks (Visual & Interactive)
 - Open [`01_Data_Analytics.ipynb`](file:///c:/Users/Lenovo/OneDrive/Desktop/CSE%20235/01_Data_Analytics.ipynb) to inspect all data ingestion, profiling, cleaning, feature engineering, and view all **12 analytical visualizations pre-rendered** (with direct matplotlib/seaborn dataset code).
